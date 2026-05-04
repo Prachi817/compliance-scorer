@@ -1,0 +1,81 @@
+
+  MEDICAL AI COMPLIANCE REPORT
+  System Assessed : U.S.–India Telemedicine AI
+  Date & Time     : 2026-05-04 07:36
+  Framework       : NIST AI RMF  |  EU AI Act  |  DPDP India Act
+
+  DOMAIN SCORES
+  ────────────────────────────────────────────────────────────────────
+  PATIENT SAFETY          ███░░░░░░░░░░░░░░░░░░░░░░░░░   12.5%
+  DATA PRIVACY            ░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0.0%
+  TRANSPARENCY            ██████░░░░░░░░░░░░░░░░░░░░░░   22.6%
+  BIAS & FAIRNESS         ░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0.0%
+  ACCOUNTABILITY          ███████████░░░░░░░░░░░░░░░░░   42.2%
+  VENDOR MANAGEMENT       ███░░░░░░░░░░░░░░░░░░░░░░░░░   11.7%
+
+  ────────────────────────────────────────────────────────────────────
+  OVERALL SCORE           ████░░░░░░░░░░░░░░░░░░░░░░░░   14.3%
+
+  JURISDICTIONAL STATUS
+  ────────────────────────────────────────────────────────────────────
+  NIST AI RMF         ████░░░░░░░░░░░░░░░░   22.1%  ● RED    — NON-COMPLIANT
+  EU AI Act           ███░░░░░░░░░░░░░░░░░   17.8%  ● RED    — NON-COMPLIANT
+  DPDP India          ██░░░░░░░░░░░░░░░░░░   11.3%  ● RED    — NON-COMPLIANT
+
+  GAP ANALYSIS  —  23 gaps identified  (17 HIGH · 6 MEDIUM · 0 LOW)
+
+  ▶  HIGH SEVERITY GAPS  (Immediate Action Required)
+
+  1. [PATIENT SAFETY]
+     Has a pre-deployment conformity assessment been completed for this AI system?
+     Answer   : NO   Weight: 10/10   Authority: EU AI Act Art. 43
+
+  2. [DATA PRIVACY]
+     Has DPDP-compliant free, specific, informed, and unambiguous patient consent been obtained?
+     Answer   : NO   Weight: 10/10   Authority: DPDP Act Section 6
+
+  3. [BIAS & FAIRNESS]
+     Has the vendor provided performance data disaggregated by race, gender, and age group?
+     Answer   : NO   Weight: 10/10   Authority: EU AI Act Art. 10
+
+  4. [PATIENT SAFETY]
+     Are acceptable performance thresholds and automatic stop criteria documented?
+     Answer   : PARTIAL   Weight: 9/10   Authority: NIST AI RMF MANAGE
+
+  5. [PATIENT SAFETY]
+     Is a post-market monitoring plan in place with defined review intervals?
+     Answer   : NO   Weight: 9/10   Authority: EU AI Act Art. 61
+
+  6. [DATA PRIVACY]
+     Has a plain-language notice of AI data processing been provided to each patient?
+     Answer   : NO   Weight: 9/10   Authority: DPDP Act Section 5
+
+  ▶  MEDIUM SEVERITY GAPS
+  1. [BIAS & FAIRNESS]  Is there a documented policy defining acceptable performance different...
+  2. [ACCOUNTABILITY]  Has an AI Risk Owner been formally designated with documented accounta...
+  3. [VENDOR MANAGEMENT]  Has a formal vendor AI risk assessment been completed prior to procure...
+  4. [TRANSPARENCY]  Have clinical staff received documented training on interpreting AI ou...
+
+  PRIORITY ACTION LIST  (Top 5 — address in this order)
+
+  Priority 1 — PATIENT SAFETY — Weight 10/10
+  Has a pre-deployment conformity assessment been completed for this AI system?
+  Regulatory authority: EU AI Act Art. 43
+
+  Priority 2 — DATA PRIVACY — Weight 10/10
+  Has DPDP-compliant free, specific, informed, and unambiguous patient consent been obtained?
+  Regulatory authority: DPDP Act Section 6
+
+  Priority 3 — BIAS & FAIRNESS — Weight 10/10
+  Has the vendor provided performance data disaggregated by race, gender, and age group?
+  Regulatory authority: EU AI Act Art. 10
+
+  Priority 4 — PATIENT SAFETY — Weight 9/10
+  Are acceptable performance thresholds and automatic stop criteria documented?
+  Regulatory authority: NIST AI RMF MANAGE
+
+  Priority 5 — PATIENT SAFETY — Weight 9/10
+  Is a post-market monitoring plan in place with defined review intervals?
+  Regulatory authority: EU AI Act Art. 61
+
+  FINAL VERDICT:  14.3%  —  NON-COMPLIANT — Do not deploy without remediation.

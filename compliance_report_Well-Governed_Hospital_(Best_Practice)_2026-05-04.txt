@@ -1,0 +1,71 @@
+
+  MEDICAL AI COMPLIANCE REPORT
+  System Assessed : Well-Governed Hospital (Best Practice)
+  Date & Time     : 2026-05-04 07:36
+  Framework       : NIST AI RMF  |  EU AI Act  |  DPDP India Act
+
+  DOMAIN SCORES
+  ────────────────────────────────────────────────────────────────────
+  PATIENT SAFETY          ████████████████████████████  100.0%
+  DATA PRIVACY            ████████████████████████░░░░   87.5%
+  TRANSPARENCY            ████████████████████████████  100.0%
+  BIAS & FAIRNESS         ████████████████████░░░░░░░░   73.5%
+  ACCOUNTABILITY          ████████████████████████████  100.0%
+  VENDOR MANAGEMENT       ████████████████░░░░░░░░░░░░   58.3%
+
+  ────────────────────────────────────────────────────────────────────
+  OVERALL SCORE           ████████████████████████░░░░   86.9%
+
+  JURISDICTIONAL STATUS
+  ────────────────────────────────────────────────────────────────────
+  NIST AI RMF         █████████████████░░░   86.1%  ● GREEN  — COMPLIANT
+  EU AI Act           █████████████████░░░   86.4%  ● GREEN  — COMPLIANT
+  DPDP India          ██████████████████░░   93.8%  ● GREEN  — COMPLIANT
+
+  GAP ANALYSIS  —  5 gaps identified  (5 HIGH · 0 MEDIUM · 0 LOW)
+
+  ▶  HIGH SEVERITY GAPS  (Immediate Action Required)
+
+  1. [BIAS & FAIRNESS]
+     Has the vendor provided performance data disaggregated by race, gender, and age group?
+     Answer   : PARTIAL   Weight: 10/10   Authority: EU AI Act Art. 10
+
+  2. [DATA PRIVACY]
+     Have cross-border data flows been mapped and appropriate transfer mechanisms implemented?
+     Answer   : PARTIAL   Weight: 9/10   Authority: DPDP Act Section 16 + GDPR Chapter V
+
+  3. [VENDOR MANAGEMENT]
+     Has the vendor provided a written EU AI Act conformity attestation for this AI system?
+     Answer   : PARTIAL   Weight: 9/10   Authority: EU AI Act Art. 43
+
+  4. [BIAS & FAIRNESS]
+     Has a local bias audit been conducted using this hospital's patient population data?
+     Answer   : PARTIAL   Weight: 8/10   Authority: NIST AI RMF MEASURE
+
+  5. [VENDOR MANAGEMENT]
+     Does the vendor contract include DPDP-compliant data processor terms for Indian patient data?
+     Answer   : NO   Weight: 8/10   Authority: DPDP Act Section 8
+
+  PRIORITY ACTION LIST  (Top 5 — address in this order)
+
+  Priority 1 — BIAS & FAIRNESS — Weight 10/10
+  Has the vendor provided performance data disaggregated by race, gender, and age group?
+  Regulatory authority: EU AI Act Art. 10
+
+  Priority 2 — DATA PRIVACY — Weight 9/10
+  Have cross-border data flows been mapped and appropriate transfer mechanisms implemented?
+  Regulatory authority: DPDP Act Section 16 + GDPR Chapter V
+
+  Priority 3 — VENDOR MANAGEMENT — Weight 9/10
+  Has the vendor provided a written EU AI Act conformity attestation for this AI system?
+  Regulatory authority: EU AI Act Art. 43
+
+  Priority 4 — BIAS & FAIRNESS — Weight 8/10
+  Has a local bias audit been conducted using this hospital's patient population data?
+  Regulatory authority: NIST AI RMF MEASURE
+
+  Priority 5 — VENDOR MANAGEMENT — Weight 8/10
+  Does the vendor contract include DPDP-compliant data processor terms for Indian patient data?
+  Regulatory authority: DPDP Act Section 8
+
+  FINAL VERDICT:  86.9%  —  COMPLIANT — Maintain and monitor.
